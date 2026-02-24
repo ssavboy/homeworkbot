@@ -12,7 +12,7 @@ Telegram‑бот на Python для автоматической проверк
 ## Технологии
 
 - Python 3.7+.  
-- Библиотека `python-telegram-bot` / `telebot` (см. `requirements.txt`).  
+- Библиотека `python-telegram-bot`.  
 - Запуск как long‑polling‑бота или в окружении с Procfile (например, Heroku).  
 
 ## Подготовка и запуск
